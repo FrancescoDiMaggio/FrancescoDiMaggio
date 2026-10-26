@@ -34,6 +34,13 @@ A tool to analyze legacy ServiceNow Workflows and support the design of new Flow
   <img src="https://github.com/FrancescoDiMaggio/Workflow-Analyzer/blob/githubpages/assets/landing-page.png?raw=true" width="600" alt="Workflow Analyzer landing page">
 </p>
 
+### [Build Agent SBOM Exploration](https://github.com/FrancescoDiMaggio/Build-Agent-SBOM-Exploration)
+A research repository exploring how the npm manifest (`package.json`) of a ServiceNow Build Agent project can become a CycloneDX 1.6 Software Bill of Materials for the ServiceNow SBOM Workspace. It includes a reproducible GitHub Actions pipeline that resolves dependencies, generates and validates `sbom.json`, and uploads it to the instance, plus scripts for pre-upload validation and authenticated upload.
+
+<p align="center">
+  <img src="https://github.com/FrancescoDiMaggio/Build-Agent-SBOM-Exploration/blob/main/docs/images/product_visual.gif?raw=true" width="600" alt="Build Agent SBOM Exploration demo">
+</p>
+
 ### [AIUX Exploration](https://github.com/FrancescoDiMaggio/AIUX-Exploration)
 Explorations on ServiceNow's [Otto](https://www.servicenow.com/platform/otto.html) AI-UX, prototyping conversational and agentic interface patterns.
 
