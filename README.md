@@ -48,6 +48,15 @@ Explorations on ServiceNow's [Otto](https://www.servicenow.com/platform/otto.htm
   <img src="https://github.com/FrancescoDiMaggio/AIUX-Exploration/blob/main/assets/otto-coin-flip-demo.gif?raw=true" width="600" alt="Otto coin flip demo">
 </p>
 
+## 🤝 Collaborations
+
+### [Now Plugin Updater](https://github.com/margi11/nowpluginupdater)
+A ServiceNow admin app by [@margi11](https://github.com/margi11) that lets administrators discover, select, and batch-install Store application updates, with dependency impact checks and server-side install monitoring. I collaborate on the project as a tester, running a series of test activities whose feedback helped shape version 1.7.0 (install queue health monitoring and blocked-operation release).
+
+<p align="center">
+  <img src="https://github.com/margi11/nowpluginupdater/blob/main/now_plugin_updater.png?raw=true" width="600" alt="Now Plugin Updater">
+</p>
+
 ## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-BuildAgent101ITA-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/search/results/all/?keywords=%23buildagent101ita&origin=HASH_TAG_FROM_FEED)
