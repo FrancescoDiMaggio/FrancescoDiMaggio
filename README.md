@@ -27,11 +27,11 @@ A ServiceNow dashboard app for monitoring Build Agent usage — conversation tra
   <img src="https://github.com/FrancescoDiMaggio/Build-Agent-Analytics/raw/main/assets/widget-app-overview-card.png" width="600" alt="Build Agent Analytics App Overview Card widget">
 </p>
 
-### [Workflow Analyzer](https://github.com/FrancescoDiMaggio/Workflow-Analyzer) · [🔗 Live Demo](https://francescodimaggio.github.io/Workflow-Analyzer/)
-A tool to analyze legacy ServiceNow Workflows and support the design of new Flows with Build Agent.
+### [CSP on ServiceNow](https://github.com/FrancescoDiMaggio/csp-servicenow)
+Uses a ServiceNow instance as a store for the Craft Sharing Protocol (CSP), where AI agents save reusable knowledge as "crafts." It combines a scoped ServiceNow app (tables, roles, REST API, and a CSP map page) with a Python backend built on the official `csp_sdk` that runs on each user's machine. Writes are attributed to real ServiceNow users, and access follows ServiceNow roles and groups.
 
 <p align="center">
-  <img src="https://github.com/FrancescoDiMaggio/Workflow-Analyzer/blob/githubpages/assets/landing-page.png?raw=true" width="600" alt="Workflow Analyzer landing page">
+  <img src="https://github.com/FrancescoDiMaggio/csp-servicenow/raw/main/assets/csp-map-demo.gif" width="600" alt="CSP map demo">
 </p>
 
 ### [Build Agent SBOM Exploration](https://github.com/FrancescoDiMaggio/Build-Agent-SBOM-Exploration)
@@ -46,6 +46,13 @@ Explorations on ServiceNow's [Otto](https://www.servicenow.com/platform/otto.htm
 
 <p align="center">
   <img src="https://github.com/FrancescoDiMaggio/AIUX-Exploration/blob/main/assets/otto-coin-flip-demo.gif?raw=true" width="600" alt="Otto coin flip demo">
+</p>
+
+### [Workflow Analyzer](https://github.com/FrancescoDiMaggio/Workflow-Analyzer) · [🔗 Live Demo](https://francescodimaggio.github.io/Workflow-Analyzer/)
+A tool to analyze legacy ServiceNow Workflows and support the design of new Flows with Build Agent.
+
+<p align="center">
+  <img src="https://github.com/FrancescoDiMaggio/Workflow-Analyzer/blob/githubpages/assets/landing-page.png?raw=true" width="600" alt="Workflow Analyzer landing page">
 </p>
 
 ## 🤝 Collaborations
